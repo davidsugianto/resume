@@ -6,9 +6,10 @@ Jakarta, ID | davidsugianto23@gmail.com | [GitHub](https://github.com/davidsugia
 
 ## Experience
 
-**Site Reliability Engineer** | ByteDance | _Mar 2025 – Present_
+**Platform Engineer** | Cekat.AI | _Aug 2026 – Present_
 
 > Build Cekat's internal developer platform on GCP/GKE across dev, staging and production; the platform now serves 31 Systems in production. Own self-service scaffolding, GitOps delivery, infrastructure as code, stateful platform services and observability.
+
 - Built bootstrap and scaffold automation that turns a service request into reviewed PRs (service repo, cloud manifests, deployment values, namespaces), and onboarded 16+ services including ai-data, backoffice, crm-core, cdp, bizops and Activepieces to the platform.
 - Shipped an SDLC release pipeline on GitHub Actions and Argo CD that builds one image and promotes the same immutable image to production, with protected approval, one-step rollback, emergency bypass, a QA post-deploy window and an Argo CD health wait. Extended it to target destinations by System and physical GKE identity, which enabled dedicated clusters.
 - Brought six GKE workload clusters (dev, staging and production, plus dedicated Activepieces clusters) under an Argo CD hub. Implemented Google SSO (Dex, Workload Identity, no static keys) and a generated per-team RBAC reconcile workflow that never grants delete, covering Argo CD, RedisInsight, the Temporal UI and the RabbitMQ management UI.
@@ -16,6 +17,8 @@ Jakarta, ID | davidsugianto23@gmail.com | [GitHub](https://github.com/davidsugia
 - Provisioned and scaffolded stateful services: self-hosted Temporal for four Systems (cdp, chat, bizops, social-monitor-temporal), a platform RabbitMQ cluster, and Redis/Valkey, each with per-team access and SSO.
 - Expanded Datadog and OpenTelemetry observability (GCP, Managed Kafka, Cloudflare, Argo CD/Rollouts, MongoDB Atlas, RabbitMQ, Redis, Supabase) with metric allowlists to cut volume. Built an in-cluster HTTP/gRPC synthetic runner with Datadog monitors and a dashboard.
 - Wrote the platform handbooks for the SDLC, Temporal, External Secrets Operator, Redis/RabbitMQ operators and migration tracking.
+
+**Site Reliability Engineer** | ByteDance | _Mar 2025 – Jul 2026_
 
 > Engineer site reliability solutions focusing on platform engineering to deliver predictive capacity planning, SDLC analytics, and unified service metadata. Achieve 100% L0/L1 service monitoring coverage and enable cost-optimized, outage-free scaling during peak campaigns through predictive capacity planning and data-driven automation. Implement large-scale cloud migration automation, ensuring high availability and multi-VDC resilience for critical services.
 
