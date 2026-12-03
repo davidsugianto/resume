@@ -2,13 +2,22 @@
 
 Jakarta, ID | davidsugianto23@gmail.com | [GitHub](https://github.com/davidsugianto) | [Linkedin](https://www.linkedin.com/in/davidsugianto8)
 
-> Engineer with 5+ years of experience building scalable cloud infrastructure, observability systems, and FinOps automation for high-traffic e-commerce platforms. Proven track record reducing manual toil by 90%, achieving 100% L0/L1 service monitoring coverage, and enabling cost-optimized, outage-free scaling during peak campaigns through predictive capacity planning and data-driven automation.
+> Engineer with 5+ years of experience building scalable cloud infrastructure, internal developer platforms, observability systems, and FinOps automation for high-traffic e-commerce platforms. Currently building Cekat's GCP/GKE platform: self-service scaffolding, GitOps delivery with Argo CD, and infrastructure as code.
 
 ## Experience
 
 **Site Reliability Engineer** | ByteDance | _Mar 2025 – Present_
 
-> Engineer site reliability solutions focusing on platform engineering to deliver predictive capacity planning, SDLC analytics, and unified service metadata. Implement large-scale cloud migration automation, ensuring high availability and multi-VDC resilience for critical services.
+> Build Cekat's internal developer platform on GCP/GKE across dev, staging and production; the platform now serves 31 Systems in production. Own self-service scaffolding, GitOps delivery, infrastructure as code, stateful platform services and observability.
+- Built bootstrap and scaffold automation that turns a service request into reviewed PRs (service repo, cloud manifests, deployment values, namespaces), and onboarded 16+ services including ai-data, backoffice, crm-core, cdp, bizops and Activepieces to the platform.
+- Shipped an SDLC release pipeline on GitHub Actions and Argo CD that builds one image and promotes the same immutable image to production, with protected approval, one-step rollback, emergency bypass, a QA post-deploy window and an Argo CD health wait. Extended it to target destinations by System and physical GKE identity, which enabled dedicated clusters.
+- Brought six GKE workload clusters (dev, staging and production, plus dedicated Activepieces clusters) under an Argo CD hub. Implemented Google SSO (Dex, Workload Identity, no static keys) and a generated per-team RBAC reconcile workflow that never grants delete, covering Argo CD, RedisInsight, the Temporal UI and the RabbitMQ management UI.
+- Delivered infrastructure as code with Terragrunt/OpenTofu and Atlantis, including new Terraform modules for Memorystore Valkey and Datadog monitors, dashboards and metric tags, plus IAM, GCS and team-ownership changes. Added platform-owned KEDA autoscaling with a scaffolder.
+- Provisioned and scaffolded stateful services: self-hosted Temporal for four Systems (cdp, chat, bizops, social-monitor-temporal), a platform RabbitMQ cluster, and Redis/Valkey, each with per-team access and SSO.
+- Expanded Datadog and OpenTelemetry observability (GCP, Managed Kafka, Cloudflare, Argo CD/Rollouts, MongoDB Atlas, RabbitMQ, Redis, Supabase) with metric allowlists to cut volume. Built an in-cluster HTTP/gRPC synthetic runner with Datadog monitors and a dashboard.
+- Wrote the platform handbooks for the SDLC, Temporal, External Secrets Operator, Redis/RabbitMQ operators and migration tracking.
+
+> Engineer site reliability solutions focusing on platform engineering to deliver predictive capacity planning, SDLC analytics, and unified service metadata. Achieve 100% L0/L1 service monitoring coverage and enable cost-optimized, outage-free scaling during peak campaigns through predictive capacity planning and data-driven automation. Implement large-scale cloud migration automation, ensuring high availability and multi-VDC resilience for critical services.
 
 - Designed and built a predictive capacity planning system using the Facebook Prophet framework to convert GMV/QPS forecasts into TCE infrastructure machine specs for Tokopedia peak campaigns, adopted by SRE teams since March 2026 across 8+ major promotional events (PayDay, Double Date, Ramadan), supporting up to $25.9M GMV per peak day and 58,000 cores while holding peak utilization to 20–45% and eliminating assumption-based provisioning.
 - Built an SDLC analytics platform tracking 27 quality metrics across 36 engineering teams (segmented by Overall Tokopedia, C-End, and Developer Platform), eliminating manual reporting (5 engineers → 0) and enabling real-time quality insights for bug resolved rates of 94.44% (online) and 100% (P0) for leadership decision-making.
@@ -40,13 +49,14 @@ Jakarta, ID | davidsugianto23@gmail.com | [GitHub](https://github.com/davidsugia
 
 ## Skills
 
-**Cloud**: AWS, GCP, Alibaba Cloud, ByteCloud, DigitalOcean <br>
-**IaC**: Terraform, Ansible, Packer, Helm <br>
-**Containers**: Kubernetes, Docker <br>
-**Observability**: Prometheus, Grafana, ELK, NewRelic <br>
-**CI/CD**: Jenkins, GitLab, ArgoCD, GitHub Actions <br>
+**Cloud**: AWS, GCP, Alibaba Cloud, ByteCloud, DigitalOcean, Cloudflare <br>
+**IaC**: Terraform, OpenTofu, Terragrunt, Atlantis, Conftest/Rego, Ansible, Packer, Helm <br>
+**Containers**: Kubernetes, GKE, Docker, KEDA, Traefik, Envoy, External Secrets Operator <br>
+**Observability**: OpenTelemetry, Datadog, Prometheus, Grafana, ELK, NewRelic <br>
+**CI/CD**: Jenkins, GitLab, GitHub Actions, GitOps, ArgoCD, Argo Rollouts <br>
+**Access**: Dex SSO, Kubernetes RBAC, Google Workspace <br>
 **Languages**: Go, Python, Bash <br>
-**Data**: BigQuery, ClickHouse, PostgreSQL, MySQL, Redis <br>
+**Data**: BigQuery, ClickHouse, PostgreSQL, MySQL, Redis/Valkey, RabbitMQ, Temporal, Kafka, Supabase, MongoDB Atlas <br>
 
 ## Education
 
