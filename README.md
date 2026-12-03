@@ -32,8 +32,6 @@ Jakarta, ID | davidsugianto23@gmail.com | [GitHub](https://github.com/davidsugia
 
 **System Engineer** | Tokopedia | _Mar 2021 – Mar 2025_
 
-> Engineered FinOps and infrastructure automation initiatives for a high-traffic e-commerce platform. Managed Infrastructure as Code (IaC), built distributed event systems, and maintained system reliability through rigorous incident response and continuous improvement processes.
-
 - Engineered a cloud cost platform integrated with Looker Studio and BigQuery for unified cost reporting, budgeting, and resource planning.
 - Developed a centralized service inventory platform through providing full visibility into service configurations, dependencies, and infrastructure details information.
 - Built a distributed event platform using Pub/Sub and Go to track cloud infrastructure lifecycle changes and drive automation workflows.
@@ -44,11 +42,6 @@ Jakarta, ID | davidsugianto23@gmail.com | [GitHub](https://github.com/davidsugia
 **DevOps Engineer** | Halalnode | _Jul 2019 – Feb 2021_
 
 > Architected and maintained foundational cloud operations, focusing on containerization, CI/CD pipeline standardization, and infrastructure automation. Deployed comprehensive monitoring stacks to ensure real-time observability and system health.
-
-- Architected containerized infrastructure (Docker/Nginx) and engineered GitLab CI/CD pipelines, standardizing delivery and boosting deployment reliability.
-- Automated infrastructure provisioning with Ansible, eliminating repetitive tasks and reducing manual effort by 90%.
-- Deployed Prometheus/Grafana monitoring stacks for real-time system and application observability, accelerating incident response and improving uptime.
-- Provisioned and maintained self-hosted PostgreSQL/MySQL databases via Docker, delivering secure, scalable data services for internal applications.
 
 ## Skills
 
