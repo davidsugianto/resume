@@ -6,7 +6,7 @@ Jakarta, ID | davidsugianto23@gmail.com | [GitHub](https://github.com/davidsugia
 
 ## Experience
 
-**Platform Engineer** | Cekat.AI | _Aug 2026 – Present_
+**Platform Engineer** | Cekat.AI | _Sep 2026 – Present_
 
 > Build Cekat's internal developer platform on GCP/GKE. It runs 31 Systems in production.
 
@@ -18,7 +18,7 @@ Jakarta, ID | davidsugianto23@gmail.com | [GitHub](https://github.com/davidsugia
 - Added Datadog and OpenTelemetry metrics for GCP, Managed Kafka, Cloudflare, Argo CD, MongoDB Atlas, RabbitMQ, Redis and Supabase, with allowlists to cut metric volume. Built an in-cluster HTTP/gRPC synthetic runner with Datadog monitors and a dashboard.
 - Wrote platform handbooks for the SDLC, Temporal, External Secrets Operator, Redis and RabbitMQ operators, and migration tracking.
 
-**Site Reliability Engineer** | ByteDance | _Mar 2025 – Jul 2026_
+**Site Reliability Engineer** | ByteDance | _Mar 2025 – Aug 2026_
 
 > Engineer site reliability solutions focusing on platform engineering to deliver predictive capacity planning, SDLC analytics, and unified service metadata. Achieve 100% L0/L1 service monitoring coverage and enable cost-optimized, outage-free scaling during peak campaigns through predictive capacity planning and data-driven automation. Implement large-scale cloud migration automation, ensuring high availability and multi-VDC resilience for critical services.
 
