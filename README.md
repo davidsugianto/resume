@@ -2,7 +2,7 @@
 
 Jakarta, ID | davidsugianto23@gmail.com | [GitHub](https://github.com/davidsugianto) | [Linkedin](https://www.linkedin.com/in/davidsugianto8) | [Download PDF](David_Sugianto_Resume.pdf)
 
-> Engineer with 5+ years of experience building scalable cloud infrastructure, internal developer platforms, observability systems, and FinOps automation for high-traffic e-commerce platforms. Currently building Cekat's GCP/GKE platform: self-service scaffolding, GitOps delivery with Argo CD, and infrastructure as code.
+> Platform and site reliability engineer with 5+ years of experience in cloud infrastructure, observability and FinOps automation for high-traffic e-commerce platforms. Now building Cekat's GCP/GKE developer platform: service scaffolding, GitOps delivery with Argo CD, and infrastructure as code.
 
 ## Experience
 
