@@ -8,15 +8,15 @@ Jakarta, ID | davidsugianto23@gmail.com | [GitHub](https://github.com/davidsugia
 
 **Platform Engineer** | Cekat.AI | _Aug 2026 – Present_
 
-> Build Cekat's internal developer platform on GCP/GKE across dev, staging and production; the platform now serves 31 Systems in production. Own self-service scaffolding, GitOps delivery, infrastructure as code, stateful platform services and observability.
+> Build Cekat's internal developer platform on GCP/GKE. It runs 31 Systems in production.
 
-- Built bootstrap and scaffold automation that turns a service request into reviewed PRs (service repo, cloud manifests, deployment values, namespaces), and onboarded 16+ services including ai-data, backoffice, crm-core, cdp, bizops and Activepieces to the platform.
-- Shipped an SDLC release pipeline on GitHub Actions and Argo CD that builds one image and promotes the same immutable image to production, with protected approval, one-step rollback, emergency bypass, a QA post-deploy window and an Argo CD health wait. Extended it to target destinations by System and physical GKE identity, which enabled dedicated clusters.
-- Brought six GKE workload clusters (dev, staging and production, plus dedicated Activepieces clusters) under an Argo CD hub. Implemented Google SSO (Dex, Workload Identity, no static keys) and a generated per-team RBAC reconcile workflow that never grants delete, covering Argo CD, RedisInsight, the Temporal UI and the RabbitMQ management UI.
-- Delivered infrastructure as code with Terragrunt/OpenTofu and Atlantis, including new Terraform modules for Memorystore Valkey and Datadog monitors, dashboards and metric tags, plus IAM, GCS and team-ownership changes. Added platform-owned KEDA autoscaling with a scaffolder.
-- Provisioned and scaffolded stateful services: self-hosted Temporal for four Systems (cdp, chat, bizops, social-monitor-temporal), a platform RabbitMQ cluster, and Redis/Valkey, each with per-team access and SSO.
-- Expanded Datadog and OpenTelemetry observability (GCP, Managed Kafka, Cloudflare, Argo CD/Rollouts, MongoDB Atlas, RabbitMQ, Redis, Supabase) with metric allowlists to cut volume. Built an in-cluster HTTP/gRPC synthetic runner with Datadog monitors and a dashboard.
-- Wrote the platform handbooks for the SDLC, Temporal, External Secrets Operator, Redis/RabbitMQ operators and migration tracking.
+- Built the scaffold automation that turns a service request into reviewed PRs for the repo, cloud manifests, deployment values and namespace. Onboarded 16+ services, including ai-data, backoffice, crm-core, cdp, bizops and Activepieces.
+- Built the SDLC release pipeline on GitHub Actions and Argo CD. It builds an image once and promotes that same image to production. Production needs approval, and the pipeline has one-step rollback, an emergency bypass, a QA window after deploy and an Argo CD health check. Target selection by System and GKE cluster allows dedicated clusters.
+- Put six GKE clusters (dev, staging, production and the Activepieces clusters) under one Argo CD hub. Set up Google SSO through Dex with Workload Identity, and a workflow that generates per-team RBAC and never grants delete. It covers Argo CD, RedisInsight, the Temporal UI and the RabbitMQ UI.
+- Wrote Terragrunt/OpenTofu changes applied through Atlantis. Added Terraform modules for Memorystore Valkey and for Datadog monitors, dashboards and metric tags. Added KEDA autoscaling with a scaffolder.
+- Set up self-hosted Temporal for four Systems (cdp, chat, bizops, social-monitor-temporal), a platform RabbitMQ cluster and Redis/Valkey, with per-team access and SSO.
+- Added Datadog and OpenTelemetry metrics for GCP, Managed Kafka, Cloudflare, Argo CD, MongoDB Atlas, RabbitMQ, Redis and Supabase, with allowlists to cut metric volume. Built an in-cluster HTTP/gRPC synthetic runner with Datadog monitors and a dashboard.
+- Wrote platform handbooks for the SDLC, Temporal, External Secrets Operator, Redis and RabbitMQ operators, and migration tracking.
 
 **Site Reliability Engineer** | ByteDance | _Mar 2025 – Jul 2026_
 
