@@ -8,9 +8,9 @@ Jakarta, Indonesia | davidsugianto23@gmail.com | [github.com/davidsugianto](http
 
 ## Experience
 
-**Platform Engineer** | Cekat.AI | _Sep 2026 - Present_
+**Senior Platform Engineer** | Cekat.AI | _Sep 2026 - Present_
 
-> Platform Engineer on Cekat's GCP/GKE developer platform, which runs 31 Systems in production.
+> Senior Platform Engineer on Cekat's GCP/GKE developer platform, which runs 31 Systems in production.
 
 - Onboarded 16+ services through self-service scaffolding that turns a service request into reviewed PRs for the repo, cloud resources, deployment values and namespace.
 - Shipped a GitHub Actions/Argo CD release pipeline that builds each image once and promotes it to production after approval; rollback is one step and waits for Synced/Healthy.
